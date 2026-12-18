@@ -2,8 +2,28 @@
 
 Update this at the end of every working session. Newest entry at the top.
 
-**Current step:** D-114. Pip concept approved. Turnaround 01 independently passed for design identity.
-Wait for owner review of the sheet. No rigging or animation.
+**Current step:** D-115. Owner approved Pip turnaround. First front construction passed independent visible
+pose review. Finish is flatter than the original painting. Pause before multiplying the style across angles.
+
+## 2026-12-17 — Pip layered front checkpoint
+
+| Status | Outcome |
+|---|---|
+| Done | 53 front layers, SVG, PNGs, metadata, three static poses, ear taper study. Independent front stills PASS. |
+| In progress | Full character build incomplete. |
+| Pending approval | Owner judgment on the flatter texture and shading before continuing. |
+| Planned for future | Soften elbow, plan weight transfer, complete turned views and validate joint limits and expressions before animation. |
+
+Verified `~/ai-studio/scratch/pip-build-01/Pip-front-01.zip` with unzip -t. Local Node/Chrome rendering of
+original drawn SVG paths. 2048×3072 RGBA canvases, visible height 2685 px. Corrected first preview's detached
+hand selection and moved shoulder, ear and head pivots inside shared coverage. checks/validate.py (lowercase
+checks directory) verified common canvases, part and pivot IDs, parent references and recomposed alpha.
+All 20 sampled parent/child disks were opaque after correction at 56 or 80 px radius. No complete rotation
+sweep, halo test, cross-view check or motion test. No new model. Reference rights remain unresolved.
+
+Independent review of final front, greeting and step found no major. Angular elbow and centred hips during
+passing step remain minor. Only the front is built. The separate ear drawing is a guide, untested on a turned
+head. All swap artwork needs dedicated review. See provenance.md and checks/review-final.md in the package.
 
 ## 2026-12-17 — Pip turnaround 01
 

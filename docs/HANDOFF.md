@@ -1,6 +1,6 @@
 # Project handoff
 
-**As of:** 2026-12-17 (Pip turnaround 01)
+**As of:** 2026-12-17 (Pip front construction 01)
 **Purpose:** concise, agent-neutral continuation brief for any coding agent using this repository. `AGENTS.md`, the
 roadmap, decision log, progress log, and current step brief remain authoritative; this file
 points to the current state and next gate rather than replacing those sources.
@@ -16,10 +16,9 @@ D-106 and the Reset section of `docs/ROADMAP.md`.
 
 ## Current stop point
 
-D-114. Owner approved Pip concept 01. Independent design review passed the four views at
-`~/ai-studio/scratch/pip-turnaround-01/pip-turnaround.png`. Read review.md and provenance.md beside it.
-Wait for owner approval of the sheet. Check front gaze, profile ear and head proportions before layered
-construction. Retain D-109 and package gates. Previous cast work is retired.
+D-115. The owner approved the turnaround. Front construction is at `~/ai-studio/scratch/pip-build-01/`.
+Read provenance.md and checks/review-final.md. Three front stills passed. Check owner preference for the
+flatter finish before extending to other views. No motion or rig yet. Previous cast retired.
 
 ## Historical cast notes (superseded)
 

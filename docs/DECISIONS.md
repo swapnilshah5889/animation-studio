@@ -1930,3 +1930,11 @@ The owner approved Pip concept 01 and requested the turnaround and early issue r
 illustration as sole reference with the same built-in concept tool as D-113, superseding the old Rowan-only
 local model brief for this design exercise. Keep film runtime offline. Include a rear view to resolve the
 strap layout and tuft direction. The sheet is pending owner approval. No production build or animation yet.
+
+## D-115: Approved Pip turnaround, front construction checkpoint (2026-12-17)
+
+Owner approved the turnaround and requested construction with early warnings. Use layered SVG with local
+transparent PNG exports at a shared scale. Draw the front first from the approved reference so a finish
+mismatch can be caught before repeating it across views. Retain the brush texture on each part. Move pupils
+away from the nose, shorten the tuft slightly, and taper the inner ear to a sliver in the profile study.
+No change to the pre-animation gates. Front still acceptance does not approve the remaining views.
