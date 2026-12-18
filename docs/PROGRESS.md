@@ -2,8 +2,28 @@
 
 Update this at the end of every working session. Newest entry at the top.
 
-**Current step:** D-115. Owner approved Pip turnaround. First front construction passed independent visible
-pose review. Finish is flatter than the original painting. Pause before multiplying the style across angles.
+**Current step:** Pip front 02 passed independent still review for the revised finish, elbow and balance.
+Await owner visual approval before other angles.
+
+## 2026-12-17 — Pip front 02, painted finish and stance
+
+| Status | Outcome |
+|---|---|
+| Done | Revised 53-layer art, curved elbow overlap, four bend samples and a held step. Independent PASS. |
+| In progress | Front construction checkpoint only. No further views or animation started. |
+| Pending approval | Owner review of the revised three poses. |
+| Planned for future | Carry approved treatment into other angles. Use relaxed paw at rest and check wrist spacing when lifting. |
+
+Preserved build 01. Verified `~/ai-studio/scratch/pip-build-02/Pip-front-02.zip` with unzip -t.
+Directional pigment strokes, layered shading and rounded arm ends replace the flatter finish and squared bend.
+Shifted hips and torso over the planted foot. Fixed initial preview clipping. All 21 overlap samples fully
+opaque on both sides, rest alpha difference zero, SVG IDs unique and paint references resolved. The step's
+silhouette centre x=1296.9 falls within sole x=1200–1550 at full scale. Toe and sole pixels match rest.
+Panel recentering explains the reviewer's perceived foot translation. This is a static visual proxy only.
+
+See checks/review.md in the ZIP. Remaining minor findings are regular stippled edges and the open palm's
+inward wrist at zero degrees in the stress test. The main rest uses the relaxed paw. No continuous motion,
+full joint sweep, new models, other views or software changes. Reference rights remain unresolved.
 
 ## 2026-12-17 — Pip layered front checkpoint
 
