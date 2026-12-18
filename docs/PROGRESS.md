@@ -2,8 +2,25 @@
 
 Update this at the end of every working session. Newest entry at the top.
 
-**Current step:** Pip front 02 passed independent still review for the revised finish, elbow and balance.
-Await owner visual approval before other angles.
+**Current step:** D-116. Pip front 02 locked. Build 03 four-view rest sheet passed independent identity review.
+Owner review of the newly constructed angles pending. No rigging or motion.
+
+## 2026-12-17 — Pip painted layers, three-quarter, profile and rear
+
+| Status | Outcome |
+|---|---|
+| Done | Three new editable views and approved front. 173 RGBA layers, 4 SVGs, 8192×3072 transparent sheet. |
+| In progress | Character package still needs pose, expression, edge and motion-range verification. |
+| Pending approval | Owner review of the four-view rest lineup. |
+| Planned for future | Static pose proofs per angle, then independent and owner review before rigging. |
+
+Verified `~/ai-studio/scratch/pip-build-03/Pip-layered-03.zip` with unzip -t and counted 173 layers.
+See checks/lineup.png, checks/review-final.md and provenance.md. Front source, parts and composite match
+build 02 byte for byte. Counts 53/53/44/23. Corrected far brow and blush overspill, three-quarter shoulder
+pivot coverage, hem overlap, profile muzzle and paw. Final independent visible design PASS. The thin profile
+ear pink is intentional per D-115. No blocker or major. All 84 sampled joint disks opaque in parent and child,
+zero rest alpha difference, full sheet panels pixel-identical to separate composites. No new models. Reference
+rights unresolved. No full joint sweep, animated test or new angle pose sheets yet.
 
 ## 2026-12-17 — Pip front 02, painted finish and stance
 

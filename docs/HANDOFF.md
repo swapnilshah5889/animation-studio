@@ -1,6 +1,6 @@
 # Project handoff
 
-**As of:** 2026-12-17 (Pip front construction 02)
+**As of:** 2026-12-17 (Pip four-view build 03)
 **Purpose:** concise, agent-neutral continuation brief for any coding agent using this repository. `AGENTS.md`, the
 roadmap, decision log, progress log, and current step brief remain authoritative; this file
 points to the current state and next gate rather than replacing those sources.
@@ -16,9 +16,10 @@ D-106 and the Reset section of `docs/ROADMAP.md`.
 
 ## Current stop point
 
-D-115. Turnaround approved. Latest is `~/ai-studio/scratch/pip-build-02/`. The revised finish, elbow
-and held step passed independent still review. Read provenance.md and checks/review.md. Wait for owner
-visual approval before other views. Keep the relaxed paw at rest. No rigging or animation yet.
+D-116. Front 02 owner-approved and locked. Current `~/ai-studio/scratch/pip-build-03/` has four layered
+rest views, independently reviewed PASS. See checks/lineup.png, checks/review-final.md and provenance.md.
+Wait for owner review of new angles. Pose sheets, expression checks, full joint limits and final art approval
+remain open before rigging. Earlier cast retired.
 
 ## Historical cast notes (superseded)
 

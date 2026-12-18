@@ -1938,3 +1938,10 @@ transparent PNG exports at a shared scale. Draw the front first from the approve
 mismatch can be caught before repeating it across views. Retain the brush texture on each part. Move pupils
 away from the nose, shorten the tuft slightly, and taper the inner ear to a sliver in the profile study.
 No change to the pre-animation gates. Front still acceptance does not approve the remaining views.
+
+## D-116: Lock Pip front 02 and extend the painted layers (2026-12-17)
+
+Owner approved the revised front treatment and requested three-quarter, profile and rear construction.
+Preserve the approved front byte for byte. Use the same painted SVG and PNG workflow, drawing hidden profile
+limbs as separate layers. Retain the narrow inner-ear taper from D-115. The four resting views require owner
+review before extending to pose checks. No rigging or motion approval is implied.
