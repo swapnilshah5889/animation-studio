@@ -2,8 +2,24 @@
 
 Update this at the end of every working session. Newest entry at the top.
 
-**Current step:** D-113. Earlier cast work retired. Pip concept 01 passed independent concept review.
-Owner approval pending before any other view or character construction.
+**Current step:** D-114. Pip concept approved. Turnaround 01 independently passed for design identity.
+Wait for owner review of the sheet. No rigging or animation.
+
+## 2026-12-17 — Pip turnaround 01
+
+| Status | Outcome |
+|---|---|
+| Done | Front, right-facing three-quarter, right profile and back. Independent design PASS. |
+| In progress | Preproduction only. No layers built. |
+| Pending approval | Owner review of the four views. |
+| Planned for future | Resolve neutral gaze, ear visibility and proportions in model drawings before building parts. |
+
+Verified `~/ai-studio/scratch/pip-turnaround-01/pip-turnaround.png` at 2002×786. Prompt, provenance and
+independent review.md beside it. Built-in image tool, approved Pip sole reference. Version, seed and rights
+unverified. No new models installed. The reviewer found mild inward gaze in front and abrupt loss of inner-ear
+pink in profile. Measured silhouettes 680–683 px tall. Tuft to strap is about 47.5% of height vs 43.5%
+in the tilted original, a possible proportion shift. Keep the original for likeness. Do not use this flattened
+sheet as the production layers (minimum 2000 px per character). No runtime code changed or motion tested.
 
 ## 2026-12-17 — New art direction and first lead concept
 

@@ -1,6 +1,6 @@
 # Project handoff
 
-**As of:** 2026-12-17 (Pip concept 01)
+**As of:** 2026-12-17 (Pip turnaround 01)
 **Purpose:** concise, agent-neutral continuation brief for any coding agent using this repository. `AGENTS.md`, the
 roadmap, decision log, progress log, and current step brief remain authoritative; this file
 points to the current state and next gate rather than replacing those sources.
@@ -16,10 +16,10 @@ D-106 and the Reset section of `docs/ROADMAP.md`.
 
 ## Current stop point
 
-D-113 supersedes all prior cast assignments. Pip, the cinnamon bear cub with the teal romper and gold star,
-passed independent concept review. Wait for owner approval of `~/ai-studio/scratch/pip-concept-01/pip.png`
-before more views. Read its review.md and provenance.md. Retain drawn 2D and the character-build gates.
-Do not resume Rowan or use the earlier cast as references.
+D-114. Owner approved Pip concept 01. Independent design review passed the four views at
+`~/ai-studio/scratch/pip-turnaround-01/pip-turnaround.png`. Read review.md and provenance.md beside it.
+Wait for owner approval of the sheet. Check front gaze, profile ear and head proportions before layered
+construction. Retain D-109 and package gates. Previous cast work is retired.
 
 ## Historical cast notes (superseded)
 

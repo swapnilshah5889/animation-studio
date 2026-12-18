@@ -1923,3 +1923,10 @@ drawn 2D, the reusable cast goal and the approval sequence. The new proposal is 
 a sleeveless teal romper. Use broad shapes and a single chest star so fabric patterns never cross elbows.
 Favor expressive replacement drawings at deep bends. This is a design proposal only. Require independent
 concept review and owner approval before turnarounds. No second cast member, rig or animation yet.
+
+## D-114: Pip concept approved, turnaround review only (2026-12-17)
+
+The owner approved Pip concept 01 and requested the turnaround and early issue report. Use the exact Pip
+illustration as sole reference with the same built-in concept tool as D-113, superseding the old Rowan-only
+local model brief for this design exercise. Keep film runtime offline. Include a rear view to resolve the
+strap layout and tuft direction. The sheet is pending owner approval. No production build or animation yet.
