@@ -1951,3 +1951,11 @@ review before extending to pose checks. No rigging or motion approval is implied
 Owner approved the four layered rest views and requested tests before rigging or animation. Preserve the
 approved layers and test placements and swap sets separately. The first independent pose review found major
 reach and profile walk issues. Keep the pose gate open. No rigging or animation authorization.
+
+## D-118: Pip pose-specific drawings and replacement rules (2026-12-17)
+
+Owner authorized four corrections and a static retest only. Retain build 03 resting layers. Use one drawn
+right-arm reach per view and two pairs of profile legs to keep limbs legible in extreme poses. The replacements
+map lists which parts to hide when each corrective is selected. Closed and half lids replace the entire eye.
+The F/V mouth uses upper teeth meeting the lower lip. This proves specific drawings only. A continuous
+150-degree shoulder rotation, opposite stride, transitions and motion still need separate verification.

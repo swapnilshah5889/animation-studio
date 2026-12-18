@@ -2,8 +2,23 @@
 
 Update this at the end of every working session. Newest entry at the top.
 
-**Current step:** D-117. Owner approved Pip build 03 turnaround. Independent static test review NEEDS WORK.
-No rig or animation. Resolve high reaches and profile walk silhouettes before repeating the pose gate.
+**Current step:** D-118. Pip 04 static retest PASS. Await owner review. No rigging or animation begun.
+
+## 2026-12-17 — Pip corrective artwork and repeat static tests
+
+| Status | Outcome |
+|---|---|
+| Done | All four findings resolved in 24 poses, 18 face states and 27 speech drawings. Independent PASS. |
+| In progress | One minor note on the compressed near ankle during profile passing. |
+| Pending approval | Owner review of the corrective art and pose sheets. |
+| Planned for future | Verify transitions and opposite stride separately. No motion or rig approval implied. |
+
+Verified `~/ai-studio/scratch/pip-build-04/Pip-04.zip` with unzip -t. See proofs/details.png,
+proofs/review.md and provenance.md. All 181 layer files present. Original active PNGs unchanged byte for
+byte. Four composite alpha comparisons exact. Original 84 sampled joint disks and eight new connections
+opaque. Sole height difference at contact is 0/0/1/0 pixels on a half-resolution canvas. Individual panels
+are recentered. These are drawn poses, not a joint sweep or timing proof. Only one leading foot was tested.
+No new model, software or production clearance. Reference rights remain unverified.
 
 ## 2026-12-17 — Pip static pose and expression tests
 

@@ -1,6 +1,6 @@
 # Project handoff
 
-**As of:** 2026-12-17 (Pip static test 01)
+**As of:** 2026-12-17 (Pip static retest 02)
 **Purpose:** concise, agent-neutral continuation brief for any coding agent using this repository. `AGENTS.md`, the
 roadmap, decision log, progress log, and current step brief remain authoritative; this file
 points to the current state and next gate rather than replacing those sources.
@@ -16,10 +16,11 @@ D-106 and the Reset section of `docs/ROADMAP.md`.
 
 ## Current stop point
 
-D-117. Owner approved the four-view artwork at `~/ai-studio/scratch/pip-build-03/`. The separate static tests
-in `~/ai-studio/scratch/pip-poses-01/` received NEEDS WORK. Read review.md. High reach and profile walking
-silhouettes are major issues. Address those and the eyelid and speech details in a bounded correction pass
-with owner direction, then repeat independent review. No rig or animation. Earlier cast retired.
+D-118. Current artwork is `~/ai-studio/scratch/pip-build-04/`. Read provenance.md and proofs/review.md.
+All four earlier findings resolved in the independent static retest. Minor compressed profile ankle remains.
+Keep the approved 03 rest layers. The reach and profile legs are replacement drawings. Motion between poses,
+full joint limits and the opposite stride are untested. Wait for owner review before further work. No rig or
+animation started.
 
 ## Historical cast notes (superseded)
 
