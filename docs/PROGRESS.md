@@ -2,10 +2,44 @@
 
 Update this at the end of every working session. Newest entry at the top.
 
-**Current step:** Rowan assembled front-view concept v3 is owner-approved and independently reviewed. Four bounded
-component-motion proofs are authorized with independent reviews. Two builders are active (head/face and arm/shoulder);
-leg/foot and torso are queued because the subagent service caps concurrency at two. No full animation test until all
-four pass. A complete rig-ready package is still not done.
+**Current step:** D-111 remains open. Rowan v3 is approved as a front concept only. No independent component
+passes were found. No full animation test or production rig is cleared.
+
+## 2026-12-17 — Restart assessment, no change of direction authorized
+
+| Status | Evidence or next decision |
+|---|---|
+| Done | Checked the real film, shot data, component evidence, and focused regression tests below. |
+| In progress | D-111 is incomplete. Earlier builder assignments are historical and do not establish active work. |
+| Pending approval | Recommend one manually drawn, registered shoulder study in place of another independent generation attempt. |
+| Planned for future | Only if approved and successful, return to the component proofs and package gates. Keep the rest of the roadmap paused. |
+
+**Preserve the software.** The original run reused Kit, Bo and the orchard (director state). ffprobe confirmed
+15 s of 1080p24 H.264 video and AAC audio in `films/real-15s/edit/final.mp4`. Two separate gaps remain.
+
+- **Visible action.** I sampled one frame per second. No balloon was visible. In the shot plan, s02_sh01 says
+  “Balloon ascends”. The executable shot has Bo jump with a grumpy expression and a rising-balloon sound.
+  `schemas/shot.schema.json` has no independent prop track. Film QA sampled eight frames and flagged expression
+  issues, missing the absent story object. Later, require each essential beat to map to a supported visible action
+  or send it back for revision before rendering. Check whether the story reads muted. The current MCP shot
+  renderer still writes Synfig scenes in `studio_core/src/studio_core/shot.py`. Blender experiments are separate.
+- **Art.** Compared the v3 reference to `~/ai-studio/scratch/rowan-component-proofs/` evidence. Arm author
+  stopped before animation (bare shoulder disk, cuff/hand mismatch, continuous sleeve). A duplicate run used
+  the same folder, see arm-shoulder/duplicate-run-addendum.md. Torso author reported FAIL (short sleeves and
+  photographic shorts). Two head clips and author reports exist, no independent acceptance found. No leg folder
+  found at the specified location. This was an inventory and still comparison, not a motion review. The built-in
+  image tool's outputs lack the recorded production provenance required here. No new assets or models used.
+
+**Proposed experiment only.** One artist, one canvas, one working session capped at two hours. Redraw the
+covered chest, shoulder, striped sleeve and hand together in separate layers using v3 as reference. No cutting.
+Inspect static rest, halfway and raised drawings plus exposed underpaint at target size. Require consistent
+costume, hand scale, stripe direction and coverage with no gaps. Get independent and owner review. If this
+fails or needs more time, stop and decide whether to simplify the design or obtain artist help. If it passes,
+test the existing two-second wave separately under D-111. No change to D-109 through D-111 made here.
+
+**Verification.** Python 3.12.15 via uv. `uv run --offline --no-sync pytest -q tests/test_{director_loop,director_pipeline,director_plans,schemas,store_contract,shot_spec,audio_lipsync,qa_checks,edit_mcp}.py -m 'not models and not render'`
+passed 217, deselected 3. The broader run with the same marker filter was interrupted for time during image
+filtering after 60 passes and one skip. Counts overlap. No fresh model run, film build or independent review.
 
 ## 2026-11-03: Owner approves Rowan v3 and four component-motion proofs
 

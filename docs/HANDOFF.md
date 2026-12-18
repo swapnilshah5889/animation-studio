@@ -1,6 +1,6 @@
 # Project handoff
 
-**As of:** 2026-11-03 (updated after the KayKit foundation fix pass)
+**As of:** 2026-12-17 (assessment only)
 **Purpose:** concise, agent-neutral continuation brief for any coding agent using this repository. `AGENTS.md`, the
 roadmap, decision log, progress log, and current step brief remain authoritative; this file
 points to the current state and next gate rather than replacing those sources.
@@ -15,6 +15,12 @@ tier and Synfig is legacy. Rain and Snow are technical rig baselines, not approv
 D-106 and the Reset section of `docs/ROADMAP.md`.
 
 ## Current stop point
+
+**December inventory overrides the November queue below.** D-111 is still open. Arm and torso authors reported
+failures, two head clips have author checks only, and no leg proof was found in the designated directory.
+No independent component passes were located. Check the scratch reports before assigning any work, especially
+the duplicate arm run. See the latest PROGRESS entry for the proposed art study, pending owner approval.
+The older KayKit route is superseded by D-109.
 
 - **Rowan front concept (2026-11-03):** assembled concept v3 is at
   `~/ai-studio/scratch/character-art-proof/rowan-assembled-front-v3.png` with a cream preview beside it. The owner
