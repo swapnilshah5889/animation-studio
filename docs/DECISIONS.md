@@ -1945,3 +1945,9 @@ Owner approved the revised front treatment and requested three-quarter, profile 
 Preserve the approved front byte for byte. Use the same painted SVG and PNG workflow, drawing hidden profile
 limbs as separate layers. Retain the narrow inner-ear taper from D-115. The four resting views require owner
 review before extending to pose checks. No rigging or motion approval is implied.
+
+## D-117: Pip build 03 approved for static pose and expression tests (2026-12-17)
+
+Owner approved the four layered rest views and requested tests before rigging or animation. Preserve the
+approved layers and test placements and swap sets separately. The first independent pose review found major
+reach and profile walk issues. Keep the pose gate open. No rigging or animation authorization.

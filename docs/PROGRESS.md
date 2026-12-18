@@ -2,8 +2,25 @@
 
 Update this at the end of every working session. Newest entry at the top.
 
-**Current step:** D-116. Pip front 02 locked. Build 03 four-view rest sheet passed independent identity review.
-Owner review of the newly constructed angles pending. No rigging or motion.
+**Current step:** D-117. Owner approved Pip build 03 turnaround. Independent static test review NEEDS WORK.
+No rig or animation. Resolve high reaches and profile walk silhouettes before repeating the pose gate.
+
+## 2026-12-17 — Pip static pose and expression tests
+
+| Status | Outcome |
+|---|---|
+| Done | 24 poses, 18 expression and blink examples, 27 speech examples. Independent NEEDS WORK. |
+| In progress | Pose acceptance remains open. Approved layer files unchanged. |
+| Pending approval | Focused corrective drawing and pose pass for the two majors and facial details. |
+| Planned for future | Re-review before rigging. Check timing, foot slide and speech sync only after motion is authorized. |
+
+Evidence in `~/ai-studio/scratch/pip-poses-01/`. Verified Pip-static-tests.zip with unzip -t. Baseline
+reach lost the paw behind the head. Foreground stacking exposed a cheek merge. Revised ankle placements
+brought both soles within one pixel of the same row at half scale in all four contact poses. Profile feet
+still merge at contact and the lifted foot blends with the shin in passing. All 24 test placements were
+inside the working canvas. Standard waves, tilts and primary emotions read clearly. Review also found
+three-quarter eyelid intrusion and weak B/G distinction. Author observed dark blink patches. No new assets,
+rigging, animation, temporal checks or software changes. See review.md and placements.json for scope.
 
 ## 2026-12-17 — Pip painted layers, three-quarter, profile and rear
 

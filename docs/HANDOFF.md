@@ -1,6 +1,6 @@
 # Project handoff
 
-**As of:** 2026-12-17 (Pip four-view build 03)
+**As of:** 2026-12-17 (Pip static test 01)
 **Purpose:** concise, agent-neutral continuation brief for any coding agent using this repository. `AGENTS.md`, the
 roadmap, decision log, progress log, and current step brief remain authoritative; this file
 points to the current state and next gate rather than replacing those sources.
@@ -16,10 +16,10 @@ D-106 and the Reset section of `docs/ROADMAP.md`.
 
 ## Current stop point
 
-D-116. Front 02 owner-approved and locked. Current `~/ai-studio/scratch/pip-build-03/` has four layered
-rest views, independently reviewed PASS. See checks/lineup.png, checks/review-final.md and provenance.md.
-Wait for owner review of new angles. Pose sheets, expression checks, full joint limits and final art approval
-remain open before rigging. Earlier cast retired.
+D-117. Owner approved the four-view artwork at `~/ai-studio/scratch/pip-build-03/`. The separate static tests
+in `~/ai-studio/scratch/pip-poses-01/` received NEEDS WORK. Read review.md. High reach and profile walking
+silhouettes are major issues. Address those and the eyelid and speech details in a bounded correction pass
+with owner direction, then repeat independent review. No rig or animation. Earlier cast retired.
 
 ## Historical cast notes (superseded)
 
