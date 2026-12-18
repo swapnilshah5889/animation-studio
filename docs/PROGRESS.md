@@ -18,7 +18,7 @@ Verified `~/ai-studio/scratch/pip-build-01/Pip-front-01.zip` with unzip -t. Loca
 original drawn SVG paths. 2048×3072 RGBA canvases, visible height 2685 px. Corrected first preview's detached
 hand selection and moved shoulder, ear and head pivots inside shared coverage. checks/validate.py (lowercase
 checks directory) verified common canvases, part and pivot IDs, parent references and recomposed alpha.
-All 20 sampled parent/child disks were opaque after correction at 56 or 80 px radius. No complete rotation
+All 21 sampled parent/child disks were opaque after correction at 56 or 80 px radius. No complete rotation
 sweep, halo test, cross-view check or motion test. No new model. Reference rights remain unresolved.
 
 Independent review of final front, greeting and step found no major. Angular elbow and centred hips during
