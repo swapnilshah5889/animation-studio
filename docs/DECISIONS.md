@@ -1905,3 +1905,12 @@ preserving its quality gates.
 ## D-111: Approve Rowan front concept and bounded part-motion proofs (2026-11-03)
 The owner approved assembled Rowan front concept v3 (`~/ai-studio/scratch/character-art-proof/rowan-assembled-front-v3.png`), which received an independent concept-art PASS. This approves the front-view design only; it does not approve the flattened illustration as a rig or production asset. The owner authorized four short component-motion proofs (head/face, arm/shoulder, leg/foot, torso) with independent reviews, running in parallel where the subagent service permits. The current service limit is two active agents, so authors and reviewers must run in bounded parallel waves rather than exceeding the cap. Each proof stays isolated in scratch and must report art source, motion range, render evidence and independent verdict. Do not start the full animation test until every component proof passes; a component that cannot be tested without unsupported cutting or missing hidden art is a failed proof, not an assumed pass. The fully layered package and character-build-spec gates remain required before production rigging.
 
+
+## D-112: Prepare reusable cast art first, starting with Rowan (2026-12-17)
+
+The owner prioritized a working film over software engineering for now and asked the assistant to create the
+characters from scratch, flagging flaws early. Start with the approved Rowan design. Use the existing layered
+SVG option in the character build spec for a bounded static study. Drawing the chest, arm and covered regions
+together lets us keep one geometry across poses. Use the flattened concept only for visual reference.
+This study does not choose a new production style or clear D-111. Review the stills before investing in a
+whole character, other cast members, motion or software. D-109 and the production package gates still apply.

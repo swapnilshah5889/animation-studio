@@ -5,6 +5,23 @@ Update this at the end of every working session. Newest entry at the top.
 **Current step:** D-111 remains open. Rowan v3 is approved as a front concept only. No independent component
 passes were found. No full animation test or production rig is cleared.
 
+## 2026-12-17 — Rowan drawn shoulder study 01 (D-112)
+
+| Status | Outcome |
+|---|---|
+| Done | Drew editable SVG art from scratch for three static poses and the exposed chest beneath the right sleeve. Independent static review NEEDS WORK. |
+| In progress | Rowan remains incomplete. The sleeve and elbow are the immediate blockers. |
+| Pending approval | Recommend one focused revision matching v3 at rest and drawing a continuous sleeve contour through the bend. |
+| Planned for future | Re-review before any motion. Keep other cast, production rig and software work paused. |
+
+Files in `~/ai-studio/scratch/rowan-drawn-01/` include `study.png`, `review.md`, `provenance.md` and
+`Rowan-study-01.zip`. Used custom SVG paths and a Chrome preview, with no extracted parts or new model.
+Verified XML, unique IDs, common viewBox, arm layers, three pivot markers on each pose and ZIP integrity.
+The independent reviewer found the shoulder attached and underpaint filled in the visible poses, but a false
+second cuff at the elbow and hard striped fabric unlike v3 are major issues. Relaxed fingers also need work.
+Stopped at the art gate. No motion, joint sweep, production package check, license clearance or software tests.
+The original reference's production provenance is unresolved. No other character was started.
+
 ## 2026-12-17 — Restart assessment, no change of direction authorized
 
 | Status | Evidence or next decision |

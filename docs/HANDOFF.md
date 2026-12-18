@@ -1,6 +1,6 @@
 # Project handoff
 
-**As of:** 2026-12-17 (assessment only)
+**As of:** 2026-12-17 (Rowan shoulder study 01)
 **Purpose:** concise, agent-neutral continuation brief for any coding agent using this repository. `AGENTS.md`, the
 roadmap, decision log, progress log, and current step brief remain authoritative; this file
 points to the current state and next gate rather than replacing those sources.
@@ -16,10 +16,15 @@ D-106 and the Reset section of `docs/ROADMAP.md`.
 
 ## Current stop point
 
+**D-112.** The owner asked us to create reusable characters from scratch, prioritizing the film over software.
+The first drawn right-shoulder study in `~/ai-studio/scratch/rowan-drawn-01/` received independent NEEDS WORK.
+Read review.md before proceeding. The shoulder coverage works in the stills, but the elbow seam and fabric
+style fail. Stop for owner direction on a focused art revision. No character or motion approval implied.
+
 **December inventory overrides the November queue below.** D-111 is still open. Arm and torso authors reported
 failures, two head clips have author checks only, and no leg proof was found in the designated directory.
 No independent component passes were located. Check the scratch reports before assigning any work, especially
-the duplicate arm run. See the latest PROGRESS entry for the proposed art study, pending owner approval.
+the duplicate arm run. See the latest PROGRESS entry for the study outcome.
 The older KayKit route is superseded by D-109.
 
 - **Rowan front concept (2026-11-03):** assembled concept v3 is at
