@@ -1,6 +1,6 @@
 # Project handoff
 
-**As of:** 2026-12-17 (Rowan shoulder study 01)
+**As of:** 2026-12-17 (Pip concept 01)
 **Purpose:** concise, agent-neutral continuation brief for any coding agent using this repository. `AGENTS.md`, the
 roadmap, decision log, progress log, and current step brief remain authoritative; this file
 points to the current state and next gate rather than replacing those sources.
@@ -15,6 +15,13 @@ tier and Synfig is legacy. Rain and Snow are technical rig baselines, not approv
 D-106 and the Reset section of `docs/ROADMAP.md`.
 
 ## Current stop point
+
+D-113 supersedes all prior cast assignments. Pip, the cinnamon bear cub with the teal romper and gold star,
+passed independent concept review. Wait for owner approval of `~/ai-studio/scratch/pip-concept-01/pip.png`
+before more views. Read its review.md and provenance.md. Retain drawn 2D and the character-build gates.
+Do not resume Rowan or use the earlier cast as references.
+
+## Historical cast notes (superseded)
 
 **D-112.** The owner asked us to create reusable characters from scratch, prioritizing the film over software.
 The first drawn right-shoulder study in `~/ai-studio/scratch/rowan-drawn-01/` received independent NEEDS WORK.

@@ -45,10 +45,9 @@ changed direction on their own.
   Their art is not approved for the film. First create and approve one canonical character illustration; then create
   reference-conditioned turnaround views, review cross-view identity, and get owner approval before rigging or animation
   (D-106).
-- **Look:** 2D or 2.5D (the owner's end goal): 3D rigs rendered to look drawn (cel shading, outlines), painted
-  backgrounds with depth (D-102). The owner's
-  references (2026-10-31) are a lush, softly lit painted 2D scene and a stylised 3D feature teaser; the
-  target is a short, well-lit cinematic children's scene, not feature-film quality.
+- **Look (D-109, D-113):** drawn 2D characters only. Previous cast art retired. Pip is the first new
+  concept pending owner approval. The old slice's cast and 3D tasks are historical. Stage the work through
+  concept, turnaround, layered artwork and pose approvals before animation.
 
 **The slice (the only active work):** first a detailed original character-art proof (D-105), then a 30-second film, 4 shots: a walk across the frame, a wave, two spoken
 lines with lip-sync, camera moves, painted backgrounds with depth, music and sound. Brief:

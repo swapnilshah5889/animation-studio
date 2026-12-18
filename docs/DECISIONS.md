@@ -1914,3 +1914,12 @@ SVG option in the character build spec for a bounded static study. Drawing the c
 together lets us keep one geometry across poses. Use the flattened concept only for visual reference.
 This study does not choose a new production style or clear D-111. Review the stills before investing in a
 whole character, other cast members, motion or software. D-109 and the production package gates still apply.
+
+## D-113: Retire earlier cast artwork and start with one new lead (2026-12-17)
+
+The owner released all previous art constraints and delegated the creative restart. Retire Rowan and the
+D-111 proof queue, including the pending D-112 sleeve revision. Preserve the files as history. Keep D-109
+drawn 2D, the reusable cast goal and the approval sequence. The new proposal is Pip, a cinnamon bear cub in
+a sleeveless teal romper. Use broad shapes and a single chest star so fabric patterns never cross elbows.
+Favor expressive replacement drawings at deep bends. This is a design proposal only. Require independent
+concept review and owner approval before turnarounds. No second cast member, rig or animation yet.

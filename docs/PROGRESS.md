@@ -2,8 +2,22 @@
 
 Update this at the end of every working session. Newest entry at the top.
 
-**Current step:** D-111 remains open. Rowan v3 is approved as a front concept only. No independent component
-passes were found. No full animation test or production rig is cleared.
+**Current step:** D-113. Earlier cast work retired. Pip concept 01 passed independent concept review.
+Owner approval pending before any other view or character construction.
+
+## 2026-12-17 — New art direction and first lead concept
+
+| Status | Outcome |
+|---|---|
+| Done | Created one original full-body bear cub illustration. Independent concept PASS. |
+| In progress | Design selection only. Previous character files preserved. |
+| Pending approval | Owner decision on Pip as the first lead. |
+| Planned for future | If accepted, check neutral proportions and gaze across views before layered construction. Test a paw near the cheek and a lifted foot in stills before motion. |
+
+Verified `~/ai-studio/scratch/pip-concept-01/pip.png` (1122×1402), prompt, provenance and independent
+review.md. Built-in image generation for concept only. Model version, seed and commercial clearance are
+unestablished. One opaque painting, no package or underlay. No scene test, animation or software changes.
+The upward glance is expressive but will need a neutral baseline. Keep a gap between raised paw and cheek.
 
 ## 2026-12-17 — Rowan drawn shoulder study 01 (D-112)
 
