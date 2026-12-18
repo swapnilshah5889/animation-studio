@@ -2,7 +2,23 @@
 
 Update this at the end of every working session. Newest entry at the top.
 
-**Current step:** D-118. Pip 04 static retest PASS. Await owner review. No rigging or animation begun.
+**Current step:** D-119. Owner approved Pip 04 artwork. Await motion approval.
+
+## 2026-12-17 — Pip front rig test 01
+
+| Status | Scope |
+|---|---|
+| Done | Three-second breath, blink, head tilt and wave. Independent frame review PASS. |
+| In progress | None |
+| Pending approval | Owner playback review of Pip-wave.mp4 |
+| Planned for future | Walk and dialogue only after approval |
+
+Local files in `~/ai-studio/scratch/pip-rig-01/` include Pip.blend, Pip-wave.mp4, review.md and a tested
+Pip-rig-test.zip. Blender verified 35 packed textures, fixed feet and eye and paw visibility across 72 frames.
+ffprobe confirmed silent 1080p at 24 fps for 3.000 s. Full decode succeeded. Full, eyes, lift and return
+motion tables showed no large spikes. Independent review used frame sequences without real-time playback.
+Minor palm change at frames 21 and 60. Add a partly turned drawing for close shots. Other views, speech,
+stride and joint limits remain untested in motion. Prior commercial clearance question remains open.
 
 ## 2026-12-17 — Pip corrective artwork and repeat static tests
 

@@ -1959,3 +1959,11 @@ right-arm reach per view and two pairs of profile legs to keep limbs legible in 
 map lists which parts to hide when each corrective is selected. Closed and half lids replace the entire eye.
 The F/V mouth uses upper teeth meeting the lower lip. This proves specific drawings only. A continuous
 150-degree shoulder rotation, opposite stride, transitions and motion still need separate verification.
+
+## D-119: Pip front-view rig test (2026-12-17)
+
+The owner approved corrected artwork 04 and authorized a three-second standing gesture. Use an orthographic
+Blender camera and packed drawn layers with parent pivots to retain the painted surface. Keep the feet
+independent of the breathing chest. Chain shoulder, elbow and wrist and swap the eyelids and palm drawings.
+This tests one front pose and a limited range. Reserve a partly turned paw for closer shots if needed.
+Wait for motion approval before walking or dialogue.

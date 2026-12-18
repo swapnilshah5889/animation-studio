@@ -1,6 +1,6 @@
 # Project handoff
 
-**As of:** 2026-12-17 (Pip static retest 02)
+**As of:** 2026-12-17 (Pip front rig test 01)
 **Purpose:** concise, agent-neutral continuation brief for any coding agent using this repository. `AGENTS.md`, the
 roadmap, decision log, progress log, and current step brief remain authoritative; this file
 points to the current state and next gate rather than replacing those sources.
@@ -16,11 +16,11 @@ D-106 and the Reset section of `docs/ROADMAP.md`.
 
 ## Current stop point
 
-D-118. Current artwork is `~/ai-studio/scratch/pip-build-04/`. Read provenance.md and proofs/review.md.
-All four earlier findings resolved in the independent static retest. Minor compressed profile ankle remains.
-Keep the approved 03 rest layers. The reach and profile legs are replacement drawings. Motion between poses,
-full joint limits and the opposite stride are untested. Wait for owner review before further work. No rig or
-animation started.
+D-119. Owner approved `~/ai-studio/scratch/pip-build-04/`. Read provenance.md before release.
+See `~/ai-studio/scratch/pip-rig-01/` for Pip-wave.mp4, packed Pip.blend, NOTES.md and review.md.
+Front standing gesture passed independent frame review with minor abrupt palm opening and closing.
+Wait for owner playback approval. No walk or dialogue started. Check the compressed raised profile ankle
+and untested opposite stride when walking is authorized.
 
 ## Historical cast notes (superseded)
 
